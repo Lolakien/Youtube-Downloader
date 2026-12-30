@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# YouTube Downloader local data and session exports
+/.youtube-downloader/
+/downloads/
+/logs/
+/browser-profile/
+*.sqlite*
+*.db
+*.db-*
+*.part
+cookies*.txt
+cookies*.json
